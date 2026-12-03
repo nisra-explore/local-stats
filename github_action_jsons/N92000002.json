@@ -576,8 +576,8 @@
     },
     "houseprices": {
       "value": {
-        "SP": null,
-        "HPI": null
+        "SP": 207272.4598,
+        "HPI": 127.5689
       }
     },
     "Satisfy": {
@@ -711,7 +711,7 @@
         "table_code": "LPSHPI01",
         "dataset_url": "https://data.nisra.gov.uk/table/LPSHPI01",
         "geog_level": "lgd",
-        "last_updated": "2026-11-25",
+        "last_updated": "2026-12-02",
         "email": "lps.statisticsbranch@finance-ni.gov.uk",
         "title": "House Price Index and Standardised Price",
         "year": "2026Q3"
