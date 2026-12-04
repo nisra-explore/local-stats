@@ -654,9 +654,9 @@
     },
     "Env_waste": {
       "perc": {
-        "LACMWR": 50.4,
-        "LACMWL": 14,
-        "LACMWER": 34.3
+        "LACMWR": 50.8,
+        "LACMWL": 4.5,
+        "LACMWER": 43.4
       }
     }
   },
@@ -964,10 +964,10 @@
         "table_code": "WASTELGD",
         "dataset_url": "https://data.nisra.gov.uk/table/WASTELGD",
         "geog_level": "lgd",
-        "last_updated": "2026-01-30",
+        "last_updated": "2026-12-04",
         "email": "env.stats@daera-ni.gov.uk",
         "title": "Northern Ireland Local Authority Collected Waste Statistics",
-        "year": "2024/25"
+        "year": "2025/26"
       }
     ],
     "Env_ghg": [

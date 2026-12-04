@@ -630,9 +630,9 @@
     },
     "Env_waste": {
       "perc": {
-        "LACMWR": 50.1,
-        "LACMWL": 7.2,
-        "LACMWER": 39.1
+        "LACMWR": 49.8,
+        "LACMWL": 10,
+        "LACMWER": 36.9
       }
     }
   },
@@ -688,7 +688,7 @@
         "table_code": "LPSHPI01",
         "dataset_url": "https://data.nisra.gov.uk/table/LPSHPI01",
         "geog_level": "lgd",
-        "last_updated": "2026-11-25",
+        "last_updated": "2026-12-02",
         "email": "lps.statisticsbranch@finance-ni.gov.uk",
         "title": "House Price Index and Standardised Price",
         "year": "2026Q3"
@@ -941,10 +941,10 @@
         "table_code": "WASTELGD",
         "dataset_url": "https://data.nisra.gov.uk/table/WASTELGD",
         "geog_level": "lgd",
-        "last_updated": "2026-01-30",
+        "last_updated": "2026-12-04",
         "email": "env.stats@daera-ni.gov.uk",
         "title": "Northern Ireland Local Authority Collected Waste Statistics",
-        "year": "2024/25"
+        "year": "2025/26"
       }
     ],
     "Env_ghg": [
